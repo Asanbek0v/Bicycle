@@ -14,7 +14,7 @@ import { MdOutlineMail } from "react-icons/md";
 const Footer = () => {
   const navigate = useNavigate();
   const [check, setCheck] = useState(false);
-  
+
   return (
     <div
       className="w-[100%] text-white  mt-[50px]"
@@ -90,7 +90,7 @@ const Footer = () => {
               <a className="text-[20px]">
                 <GiSmartphone />
               </a>
-              <h6>+996 (995) 25-55-92</h6>
+              <h6>+996 (704) 21-07-06</h6>
             </div>
             <div className="flex items-center gap-[10px]">
               <a className="text-[20px]">
@@ -102,7 +102,7 @@ const Footer = () => {
               <a className="text-[20px]">
                 <MdOutlineMail />
               </a>
-              <h6>ashimalievkyaz@gmail.com</h6>
+              <h6>dastanasanbekov130@gmail.com</h6>
             </div>
           </div>
         </div>
